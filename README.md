@@ -53,7 +53,8 @@ Soy estudiante de **Ingeniería de Sistemas** en la **CUC - Universidad de la Co
 ```text
 Nombre:   Leandro Mendoza
 Rol:      Full Stack Developer en formación
-Estudios: Ingeniería de Sistemas - CUC
+Estudios: Ingeniería de Sistemas - CUC - 4to semestre
+Correo: lmendozan@cuc.edu.co
 Código:   Python | JavaScript | TypeScript | HTML | CSS
 Meta:     Aprender, crear y crecer cada día
 ```
