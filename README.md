@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=58A6FF&center=true&vCenter=true&width=435&lines=Hola%2C+soy+Leandro+Mendoza+%F0%9F%91%8B;Fullstack+Developer;Estudiante+de+Ingenier%C3%ADa+de+Sistemas" alt="Typing SVG" />
+<h1>Hola, soy Leandro Mendoza <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 
 # 🚀 Bienvenido a mi perfil
 
